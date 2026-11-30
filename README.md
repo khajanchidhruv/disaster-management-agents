@@ -115,6 +115,3 @@ disaster-management-system/
 
 ---
 
-## 📝 License
-
-Final Year Academic Project — For educational purposes.
